@@ -21,7 +21,7 @@ jobs:
       - name: Check required files
         run: |
           test -f README.md || { echo "README.md is missing"; exit 1; }
-          test -f stock.csv || { echo "menu.html is missing"; exit 1; }
+          test -f menu.html || { echo "menu.html is missing"; exit 1; }
 
       - name: Build message
         run: echo "CampusKart build passed"
